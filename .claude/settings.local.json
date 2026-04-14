@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python odoo_sql.py)",
+      "Bash(psql -U postgres -c \"\\\\du\")",
+      "Bash(psql -U postgres -c \"\\\\l\")",
+      "Bash(where psql:*)",
+      "Read(//c/Program Files/PostgreSQL//**)",
+      "Read(//c/Program Files/PostgreSQL/**)",
+      "Bash(\"/c/Program Files/PostgreSQL/18/bin/psql\" -U postgres -c \"\\\\du\")",
+      "Bash(\"/c/Program Files/PostgreSQL/18/bin/psql\" -U postgres -c \"\\\\l\")",
+      "Bash(PGPASSWORD=odoo \"/c/Program Files/PostgreSQL/18/bin/psql\" -U odoo -h 127.0.0.1 -c \"\\\\du\")",
+      "Bash(PGPASSWORD=\"\" \"/c/Program Files/PostgreSQL/18/bin/psql\" -U postgres -h 127.0.0.1 -c \"\\\\du\")",
+      "Bash(PGPASSWORD=\"postgres\" \"/c/Program Files/PostgreSQL/18/bin/psql\" -U postgres -h 127.0.0.1 -c \"\\\\du\")",
+      "Bash(docker exec:*)",
+      "Bash(python -c \"import psycopg2; print\\(psycopg2.__version__\\); import psycopg2.extras; print\\(psycopg2.__libpq_version__\\)\")",
+      "Bash(python -c ':*)",
+      "Bash(netstat -ano)",
+      "Bash(tasklist /FI \"PID eq 7440\")",
+      "Bash(tasklist /FI \"PID eq 41816\")",
+      "Bash(powershell -Command \"Get-Process -Id 7440, 41816 | Select-Object Id, ProcessName, Path\")",
+      "Bash(docker compose:*)",
+      "Bash(pip install:*)"
+    ]
+  }
+}

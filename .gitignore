@@ -1,0 +1,14 @@
+# Virtual Environment
+venv_odoo/
+venv/
+__pycache__/
+
+# Excel/CSV outputs
+*.xlsx
+*.csv
+
+# Environment variables
+.env
+
+# Odoo data
+addons/__pycache__/
