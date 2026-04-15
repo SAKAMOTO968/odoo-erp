@@ -7,9 +7,9 @@ from email.mime.base import MIMEBase
 from email import encoders
 
 # ตั้งค่า Email
-EMAIL_SENDER    = "monthontham123@gmail.com"
+EMAIL_SENDER    = "xxxx@gmail.com"
 EMAIL_PASSWORD  = "pacu ufxj hinr scdw"
-EMAIL_RECEIVER  = "sosider45@gmail.com"
+EMAIL_RECEIVER  = "xxxx@gmail.com"
 
 # เชื่อมต่อ Odoo
 url         = "http://localhost:8069"
